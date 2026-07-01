@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <title>Personal Fianance Management</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <link rel="stylesheet" href="css/index.css">
+
+</head>
+
+<body>
+  <div class="header">
+    <h2 class="website-name"> Personal Finance Management</h2>
+  </div>
+  <div class="dashboard">
+    <div class="container1">
+      <div class="container2">
+        <div class="container3">
+          <div class="total-income">
+            <div class="income-heading">
+              <div class="text-income">Total Income:</div>
+              <div><input type="number" onkeydown="editIncome(event)" class="edit-income js-edit-income"
+                  placeholder="Edit Total Income...."></div>
+            </div>
+            <div>
+              <p class="display-income js-display-income"></p>
+            </div>
+          </div>
+          <div class="expenses">
+            <div class="expenses-heading">
+              <div class="text-expenses">Expenses:</div>
+            </div>
+            <div>
+              <p class="display-expenses js-display-expenses">0</p>
+            </div>
+          </div>
+          <div class="savings">
+            <div class="savings-heading">
+              <div class="text-savings">Savings:</div>
+            </div>
+            <div>
+              <p class="display-savings js-display-savings">0</p>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="transactions">
+        <div class="transactions-header">
+          <div class="style2">Transactions</div>
+          <div class="sortingAll">
+          <div class="sorting"><select id="sort" onchange="sortElements()">
+            <option value="Oldest" id="Oldest">Oldest</option>
+            <option value="Newest" id="Newest">Newest</option>
+            <option value="Highest amount" id="Highest amount">Highest amount</option>
+            <option value="Lowest amount" id="Lowest amount">Lowest amount</option>
+          </select></div>
+          <div class="sorting" onchange="filterElements()"><select id="filter">
+            <option value="Type" id="Type">Type</option>
+            <option value="Category" id="Category">Category</option>
+            <option value="Date-Range" id="Date-Range">Date-Range</option>
+          </select></div>
+          <div class="filterInside js-filterInside">
+           
+          </div>
+           <div class="filterInside js-filterInside2">
+            
+           </div>
+        
+        
+        
+        
+        
+        </div>
+          <div class="contain1 js-contain1">
+            <div class="name">
+              <div class="style1">Name</div>
+            </div>
+            <div class="amount">
+              <div class="style1">Amount</div>
+            </div>
+            <div class="type">
+              <div class="style1">Type</div>
+            </div>
+            <div class="category">
+              <div class="style1">Category</div>
+            </div>
+            <div class="date">
+              <div class="style1">Date</div>
+            </div>
+            <div class="style1"><input class="style js-style" type="text" placeholder="Search...." onkeydown="search(event)"></div>
+            <div class="style1"></div>
+          </div>
+
+
+        </div>
+        <div class="input-element js-input-element"></div>
+        <div class="add-transaction">
+          <div class="style2">Add Transactions</div>
+          <form name="add">
+            <div class="input-name">
+              <label>Name:</label>
+              <input class=" js-input-name" type="text" required>
+            </div>
+            <div class="input-amount ">
+              <label>Amount: </label>
+              <input class="js-input-amount" type="number" required>
+            </div>
+            <div class="input-type">
+              <label>Type:</label>
+              <select id="select-type">
+                <option id="income" value="income">income</option>
+                <option id="expense" value="expense">expense</option>
+              </select>
+            </div>
+            <div class="input-category ">
+              <label>Category: </label>
+              <input class="js-input-category" type="text" required>
+            </div>
+            <div class="input-date">
+              <label>Date:</label>
+              <input class=" js-input-date" type="date" required>
+            </div>
+            <div class="Submit">
+              <button type="button" onclick="inputTransaction()" class="done">Done</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </div>
+  </div>
+  </div>
+</body>
+<script src="scripts/index.js"></script>
+
+</html>
